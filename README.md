@@ -1,7 +1,7 @@
 # Hi, I'm Aakash 👋
 
 Lead Software Engineer & Solutions Architect based in Auckland, NZ.  
-I build distributed systems, data pipelines, and AI-native infrastructure — and I like doing it in the open.
+I build distributed systems, data pipelines, and AI-native infrastructure and I like doing it in the open.
 
 ---
 
