@@ -7,16 +7,16 @@ I build distributed systems, data pipelines, and AI-native infrastructure and I 
 
 ## 🔨 What I'm working on
 
-- **[VecLite](https://github.com/thealpha93/VecLite)** — client-side vector search that scales. Rust/WASM powered, 100k vectors in 400ms, entirely in the browser. No server. No API keys. No data leaves the device.
-- **IoT telemetry at scale** — Go + Kafka + TimescaleDB pipeline handling 16K msg/s
-- **LLM-native tooling** — agentic workflows, RAG pipelines, MCP servers
-- **DevSecOps patterns** — security-first architecture from day one, not bolted on at the end
+- **[VecLite](https://github.com/thealpha93/VecLite)**: client-side vector search that scales. Rust/WASM powered, 100k vectors in 400ms, entirely in the browser. No server. No API keys. No data leaves the device.
+- **IoT telemetry at scale**: Go + Kafka + TimescaleDB pipeline handling 16K msg/s
+- **LLM-native tooling**: agentic workflows, RAG pipelines, MCP servers
+- **DevSecOps patterns**: security-first architecture from day one, not bolted on at the end
 
 ---
 
 ## 🌟 Featured: VecLite
 
-> Client-side vector search that scales. Rust/WASM powered — works where pure JS breaks down.
+> Client-side vector search that scales. Rust/WASM powered, works where pure JS breaks down.
 
 ```ts
 import { VecLite } from 'veclite'
@@ -40,10 +40,10 @@ const results = db.search({ vector: queryEmbedding, topK: 5 })
 
 ## 🤝 Open to
 
-- **Contributing** to OSS projects in Go, TypeScript, or Rust — especially distributed systems, data infra, or AI tooling
-- **Collaborators** on VecLite and other projects — PRs, issues, and ideas are genuinely welcome
+- **Contributing** to OSS projects in Go, TypeScript, or Rust: especially distributed systems, data infra, or AI tooling
+- **Collaborators** on VecLite and other projects: PRs, issues, and ideas are genuinely welcome
 - **Mentoring** engineers navigating the jump from mid to senior, or into architecture
-- **Building together** — if you have an interesting problem, let's talk
+- **Building together**: if you have an interesting problem, let's talk
 
 ---
 
@@ -69,7 +69,7 @@ const results = db.search({ vector: queryEmbedding, topK: 5 })
 
 ## 🌐 More about me
 
-If you want the full picture — past work, case studies, and what I'm thinking about —  
+If you want the full picture, past work, case studies, and what I'm thinking about -  
 → [scalewithaakash.pages.dev](https://scalewithaakash.pages.dev)
 
 Or just say hi: **tmaakash143@gmail.com**
