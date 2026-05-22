@@ -62,8 +62,8 @@ const results = db.search({ vector: queryEmbedding, topK: 5 })
 
 ## 📊 GitHub Stats
 
-![Aakash's GitHub stats](https://github-readme-stats.vercel.app/api?username=thealpha93&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thealpha93&layout=compact&theme=dark&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=thealpha93&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=thealpha93&layout=donut&theme=dark&hide_border=true)
 
 ---
 
