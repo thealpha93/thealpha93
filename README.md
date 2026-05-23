@@ -70,6 +70,6 @@ const results = db.search({ vector: queryEmbedding, topK: 5 })
 ## 🌐 More about me
 
 If you want the full picture, past work, case studies, and what I'm thinking about -  
-→ [scalewithaakash.pages.dev](https://scalewithaakash.pages.dev)
+→ [scalewithaakash.com](https://scalewithaakash.com)
 
 Or just say hi: **tmaakash143@gmail.com**
